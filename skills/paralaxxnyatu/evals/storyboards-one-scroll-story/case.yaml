@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: storyboards-one-scroll-story
+expected_outcome: |
+  storyboard.md plans a "scroll" type site without building it. It lays the six chapters along one
+  camera number line (a cam range per chapter), gives each chapter an hour of day and a light colour,
+  a set piece, who is on screen, and the text blocks with their positions. It lists the art to order
+  (a title portrait, side-on travellers, one set piece per chapter, buildings ordered without fire or
+  people) and commits to a look (a concrete reference, inks, typefaces) that is not the ninja site's
+  indigo and persimmon. History is handled carefully: uncertain details are hedged or left out.

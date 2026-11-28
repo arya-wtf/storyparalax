@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: builds-short-scroll-site
+expected_outcome: |
+  A working "scroll" type site in a new project folder: one sticky stage with layers at different
+  depths driven by a single camera value, three chapters with no hard section breaks, Indonesian copy,
+  at most five rendered images, a light layer that changes along the journey, and travellers or a
+  subject that stay on screen. The skill's smoke test passes on localhost for desktop, phone and reduced
+  motion. Nothing is deployed, and the final message says what was and was not tested.
+  This case renders images and takes a long time; run it on purpose, not as part of a quick check.

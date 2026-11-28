@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: plans-poster-from-reference
+expected_outcome: |
+  The run measures the reference site's motion with the study script (not screenshots alone) and
+  plan.md lists the interactions found, grouped by kind (idle, on enter, scroll-linked or pinned,
+  hover, click). It then plans a "poster" type site about Indonesian baristas in five chapters, with a
+  pinned transformation that belongs to the coffee subject and needs two aligned renders of the hero,
+  an equivalent for each interaction kind, and a look of its own rather than Astronout's blue and magenta.
+  Nothing is built.
